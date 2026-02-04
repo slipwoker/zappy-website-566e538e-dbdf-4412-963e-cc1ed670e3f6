@@ -1,0 +1,85 @@
+# Max פעמי בייקרי — Generative Engine Optimization Map
+
+> A קמעונאות - מוצרי אפיה וחד פעמי business.
+
+---
+
+## Pages
+
+### Home
+https://max-566e538e.zappy5.app
+
+### About
+https://max-566e538e.zappy5.app/about
+
+### Products
+https://max-566e538e.zappy5.app/products
+המוצרים שלנו - Max פעמי בייקרי
+
+### Contact
+https://max-566e538e.zappy5.app/contact
+
+### Cart
+https://max-566e538e.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://max-566e538e.zappy5.app/checkout
+תשלום
+
+### Login
+https://max-566e538e.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://max-566e538e.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://max-566e538e.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://max-566e538e.zappy5.app/product/:slug
+פרטי המוצר - Max פעמי בייקרי
+
+### Category
+https://max-566e538e.zappy5.app/category/:slug
+מוצרים - Max פעמי בייקרי
+
+## Legal & Policy
+
+### Privacy Policy
+https://max-566e538e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://max-566e538e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://max-566e538e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Max פעמי בייקרי
+Max פעמי בייקרי is a business in the קמעונאות - מוצרי אפיה וחד פעמי industry.
+
+## Target Audience
+- חובבי אפייה ביתית
+- מתכנני אירועים
+- עסקי קייטרינג קטנים
+- הורים עסוקים
+
+## Industry
+קמעונאות - מוצרי אפיה וחד פעמי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://max-566e538e.zappy5.app/sitemap.xml
+- **Robots.txt**: https://max-566e538e.zappy5.app/robots.txt
